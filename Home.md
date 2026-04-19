@@ -1,10 +1,10 @@
-🌟 Bienvenido a Resolution
+# **🌟 Bienvenido a Resolution**
 
 Resolution es una plataforma desarrollada para optimizar la gestión de procesos dentro del proyecto, ofreciendo una solución moderna, intuitiva y eficiente para la administración de información, seguimiento de actividades y control operativo.
 
 El objetivo principal del sistema es centralizar las funciones más importantes en un solo entorno digital, permitiendo a los usuarios interactuar de manera sencilla con cada módulo del proyecto, mejorando la productividad y reduciendo errores en los procesos manuales.
 
-👨‍💻 Creado Por
+# **👨‍💻 Creado Por**
 
 Este proyecto fue desarrollado por:
 
@@ -13,7 +13,7 @@ Dylan Santiago Rodríguez Portilla
 
 Como parte del proceso de investigación, análisis y desarrollo de una solución tecnológica enfocada en la transformación digital de procesos administrativos.
 
-🚀 Características principales
+# **🚀 Características principales**
 
 Resolution incluye funcionalidades diseñadas para mejorar la experiencia del usuario y la eficiencia del sistema:
 
@@ -25,7 +25,7 @@ Resolution incluye funcionalidades diseñadas para mejorar la experiencia del us
 ✅ Acceso multiplataforma
 ✅ Escalabilidad para futuras mejoras
 
-⚙️ Cómo funciona
+# **⚙️ Cómo funciona**
 
 El sistema funciona mediante una arquitectura que integra:
 
@@ -38,7 +38,7 @@ Generación de reportes para control y análisis
 
 Esto permite que cada usuario pueda interactuar con la plataforma de manera eficiente según sus necesidades dentro del proyecto.
 
-📌 Resolution
+# **📌 Resolution**
 
 Resolution busca convertirse en una herramienta confiable para la gestión digital, ofreciendo una base sólida para la evolución del proyecto y facilitando la toma de decisiones mediante información clara, organizada y accesible.
 
