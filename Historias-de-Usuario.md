@@ -3,15 +3,15 @@
 | RF01 | Creación de usuarios por funcionarios | [HU001](https://github.com/MAKEBUZ/watsolution_web/issues/16) |
 | RF02 | Restricción de registro solo a funcionarios | [HU001](https://github.com/MAKEBUZ/watsolution_web/issues/16) |
 | RF03 | Validación de unicidad de usuario | [HU001](https://github.com/MAKEBUZ/watsolution_web/issues/16) |
-| RF04 | Edición de información de usuarios | HU002 |
-| RF05 | Desactivación de usuarios | HU003 |
-| RF06 | Gestión de roles | HU004 |
-| RF07 | Inicio de sesión de usuarios | HU005 |
-| RF08 | Inicio de sesión de funcionarios | HU006 |
-| RF09 | Cierre de sesión | HU007 |
-| RF10 | Expiración automática de sesión | HU007 |
-| RF11 | Recuperación de contraseña | HU008 |
-| RF12 | Persistencia segura de sesión | HU007 |
+| RF04 | Edición de información de usuarios | [HU002](https://github.com/MAKEBUZ/watsolution_web/issues/17) |
+| RF05 | Desactivación de usuarios | [HU003](https://github.com/MAKEBUZ/watsolution_web/issues/18) |
+| RF06 | Gestión de roles | [HU004](https://github.com/MAKEBUZ/watsolution_web/issues/19) |
+| RF07 | Inicio de sesión de usuarios | [HU005](https://github.com/MAKEBUZ/watsolution_web/issues/20) |
+| RF08 | Inicio de sesión de funcionarios | [HU006](https://github.com/MAKEBUZ/watsolution_web/issues/21) |
+| RF09 | Cierre de sesión | [HU007](https://github.com/MAKEBUZ/watsolution_web/issues/22) |
+| RF10 | Expiración automática de sesión | [HU007](https://github.com/MAKEBUZ/watsolution_web/issues/22) |
+| RF11 | Recuperación de contraseña | [HU008](https://github.com/MAKEBUZ/watsolution_web/issues/23) |
+| RF12 | Persistencia segura de sesión | [HU007](https://github.com/MAKEBUZ/watsolution_web/issues/22) |
 | RF13 | Generación automática de facturas | HU015 |
 | RF14 | Cálculo automático de tarifas | HU015 |
 | RF15 | Generación manual de facturas | HU016 |
