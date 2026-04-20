@@ -77,8 +77,8 @@ Análisis de datos
 
 Este proyecto fue desarrollado por:
 
-> 👨‍🎓 Diego Alejandro Ocampo Madroñero
-> 👨‍🎓 Dylan Santiago Rodríguez Portilla
+* > 👨‍🎓 Diego Alejandro Ocampo Madroñero
+* > 👨‍🎓 Dylan Santiago Rodríguez Portilla
 
 Programa de Ingeniería de Software
 Universidad Cooperativa de Colombia
