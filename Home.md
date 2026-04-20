@@ -89,11 +89,11 @@ Pasto – Nariño
 
 WatSolution busca generar un impacto positivo en:
 
-💧 La administración del recurso hídrico
-📈 La eficiencia del acueducto
-🤝 La relación con la comunidad
-📊 La toma de decisiones basada en datos
-🌱 La sostenibilidad del servicio
+* 💧 La administración del recurso hídrico
+* 📈 La eficiencia del acueducto
+* 🤝 La relación con la comunidad
+* 📊 La toma de decisiones basada en datos
+* 🌱 La sostenibilidad del servicio
 
 ## 💡 Visión
 
