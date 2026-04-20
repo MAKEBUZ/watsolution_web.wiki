@@ -11,15 +11,15 @@ El proyecto nace como una solución tecnológica orientada a mejorar la eficienc
 
 WatSolution permite centralizar y automatizar múltiples procesos del acueducto en una sola plataforma:
 
-✅ Registro y gestión de usuarios
-✅ Lectura de medidores mediante códigos QR
-✅ Generación automática de facturas
-✅ Historial de consumo por vivienda
-✅ Pagos digitales integrados
-✅ Notificaciones por WhatsApp y SMS
-✅ Panel administrativo con estadísticas
-✅ Monitoreo del nivel de agua con IoT
-✅ Chatbot inteligente para atención al usuario
+* ✅ Registro y gestión de usuarios
+* ✅ Lectura de medidores mediante códigos QR
+* ✅ Generación automática de facturas
+* ✅ Historial de consumo por vivienda
+* ✅ Pagos digitales integrados
+* ✅ Notificaciones por WhatsApp y SMS
+* ✅ Panel administrativo con estadísticas
+* ✅ Monitoreo del nivel de agua con IoT
+* ✅ Chatbot inteligente para atención al usuario
 
 Su propósito principal es reducir errores, ahorrar tiempo y mejorar la experiencia tanto para los funcionarios como para los usuarios del servicio.
 
