@@ -21,13 +21,13 @@
 | RF19 | Impresión de facturas | HU017 |
 | RF20 | Descarga de facturas | HU018 |
 | RF21 | Validación antifraude en factura | HU017 |
-| RF22 | Escaneo de código QR | HU009 |
-| RF23 | Registro de lectura | HU011 |
-| RF24 | Cálculo de consumo | HU011 |
-| RF25 | Registro sin conexión | HU012 |
-| RF26 | Sincronización automática | HU012 |
-| RF27 | Resolución de conflictos de sincronización | HU012 |
-| RF28 | Historial de consumo | HU011, HU014 |
+| RF22 | Escaneo de código QR | [HU009](https://github.com/MAKEBUZ/watsolution_web/issues/24) |
+| RF23 | Registro de lectura | [HU011](https://github.com/MAKEBUZ/watsolution_web/issues/26) |
+| RF24 | Cálculo de consumo | [HU011](https://github.com/MAKEBUZ/watsolution_web/issues/26) |
+| RF25 | Registro sin conexión | [HU012](https://github.com/MAKEBUZ/watsolution_web/issues/27) |
+| RF26 | Sincronización automática | [HU012](https://github.com/MAKEBUZ/watsolution_web/issues/27) |
+| RF27 | Resolución de conflictos de sincronización | [HU012](https://github.com/MAKEBUZ/watsolution_web/issues/27) |
+| RF28 | Historial de consumo | [HU011](https://github.com/MAKEBUZ/watsolution_web/issues/26), [HU014](https://github.com/MAKEBUZ/watsolution_web/issues/29)|
 | RF29 | Pago en línea PSE | HU019 |
 | RF30 | Confirmación de pago | HU019 |
 | RF31 | Asociación pago-factura | HU019 |
@@ -54,8 +54,8 @@
 | RF52 | Métricas de uso del sistema | HU028 |
 | RF53 | Indicadores del sistema | HU028 |
 | RF54 | Visualización de facturas del usuario | HU018 |
-| RF55 | Consulta mensual de consumo | HU014 |
-| RF56 | Consulta anual de consumo | HU014 |
+| RF55 | Consulta mensual de consumo | [HU014](https://github.com/MAKEBUZ/watsolution_web/issues/29) |
+| RF56 | Consulta anual de consumo | [HU014](https://github.com/MAKEBUZ/watsolution_web/issues/29) |
 | RF57 | Panel de usuario | HU018 |
 | RF58 | Panel administrativo | HU028 |
 | RF59 | Estadísticas administrativas | HU021, HU028 |
@@ -68,13 +68,13 @@
 | RF66 | Alertas del tanque | HU030 |
 | RF67 | Almacenamiento en la nube | HU031 |
 | RF68 | Copias de seguridad | HU031 |
-| RF69 | Búsqueda de usuarios | HU010 |
+| RF69 | Búsqueda de usuarios | [HU010](https://github.com/MAKEBUZ/watsolution_web/issues/25) |
 | RF70 | Restauración de respaldo | HU031 |
-| RF71 | Consulta de usuarios | HU010 |
-| RF72 | Historial por usuario | HU014 |
-| RF73 | Visualización móvil | HU009, HU011 |
+| RF71 | Consulta de usuarios | [HU010](https://github.com/MAKEBUZ/watsolution_web/issues/25) |
+| RF72 | Historial por usuario | [HU014](https://github.com/MAKEBUZ/watsolution_web/issues/29) |
+| RF73 | Visualización móvil | [HU009](https://github.com/MAKEBUZ/watsolution_web/issues/24), [HU011](https://github.com/MAKEBUZ/watsolution_web/issues/26) |
 | RF74 | Impresión desde aplicación móvil | HU017 |
-| RF75 | Registro de funcionario responsable | HU011, HU020 |
-| RF76 | Historial diario de mediciones | HU013 |
-| RF77 | Control de lectura diaria | HU013 |
-| RF78 | Auditoría de acciones | HU013, HU020 |
+| RF75 | Registro de funcionario responsable | [HU011](https://github.com/MAKEBUZ/watsolution_web/issues/26), HU020 |
+| RF76 | Historial diario de mediciones | [HU013](https://github.com/MAKEBUZ/watsolution_web/issues/28) |
+| RF77 | Control de lectura diaria | [HU013](https://github.com/MAKEBUZ/watsolution_web/issues/28) |
+| RF78 | Auditoría de acciones | [HU013](https://github.com/MAKEBUZ/watsolution_web/issues/28), HU020 |
