@@ -1,6 +1,6 @@
 # **1. Gestión de Usuarios**
 
-## RF01 – Creación de usuarios por funcionarios
+### RF01 – Creación de usuarios por funcionarios
 El sistema debe permitir únicamente a los funcionarios registrar nuevos usuarios mediante formulario con datos personales.
 
 ## RF02 – Restricción de registro
