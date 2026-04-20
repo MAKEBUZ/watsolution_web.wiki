@@ -42,7 +42,7 @@ El sistema debe mantener la sesión activa hasta cierre o expiración.
 
 
 
-# ** 3. Facturación**
+# **3. Facturación**
 
 ## RF13 – Generación automática de facturas
 El sistema debe generar facturas mensuales según consumo.
@@ -73,7 +73,7 @@ El sistema debe incluir código QR o único en facturas.
 
 
 
-# ** 4. Medición de Consumo**
+# **4. Medición de Consumo**
 
 ## RF22 – Escaneo de QR
 El sistema debe identificar usuarios mediante QR.
@@ -98,7 +98,7 @@ El sistema debe almacenar consumo mensual y anual.
 
 
 
-# ** 5. Pagos**
+# **5. Pagos**
 RF29 – Pago en línea (PSE)
 El sistema debe permitir pagos en línea.
 
