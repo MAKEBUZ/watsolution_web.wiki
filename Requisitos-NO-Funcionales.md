@@ -80,7 +80,7 @@ El sistema debe permitir agregar nuevos módulos sin afectar los existentes.
 
 
 
-7. Mantenibilidad
+# 7. Mantenibilidad
 
 RNF19 – Facilidad de mantenimiento
 El sistema debe permitir realizar actualizaciones sin afectar la información almacenada.
@@ -90,7 +90,7 @@ El sistema debe registrar automáticamente errores para facilitar mantenimiento 
 
 
 
-8. Integridad de datos
+# 8. Integridad de datos
 
 RNF21 – Integridad de información
 El sistema debe garantizar que los datos no sean alterados sin autorización.
@@ -100,7 +100,7 @@ La información registrada offline debe coincidir con la información almacenada
 
 
 
-9. Interoperabilidad
+# 9. Interoperabilidad
 
 RNF23 – Integración con servicios externos
 El sistema debe integrarse correctamente con:
@@ -115,7 +115,7 @@ Los módulos web, móvil y chatbot deben compartir información en tiempo real.
 
 
 
-10. Confiabilidad
+# 10. Confiabilidad
 
 RNF25 – Precisión en cálculos
 El sistema debe calcular el consumo y facturación con una precisión del 100 % según la fórmula configurada.
