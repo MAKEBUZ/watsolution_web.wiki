@@ -103,4 +103,4 @@ Convertir a WatSolution en una plataforma escalable que pueda ser implementada e
 
 Digitalizar y optimizar la gestión del Acueducto Juanoy mediante una solución tecnológica moderna, segura e inteligente.
 
-🌊 WatSolution — Tecnología al servicio del agua y la comunidad
+**🌊 WatSolution — Tecnología al servicio del agua y la comunidad**
