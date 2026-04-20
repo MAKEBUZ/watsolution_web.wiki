@@ -1,8 +1,8 @@
 | Requisito Funcional | Descripción del requisito | Historia(s) de Usuario relacionada(s) |
 |---------------------|--------------------------|---------------------------------------|
 | RF01 | Creación de usuarios por funcionarios | [HU001](https://github.com/MAKEBUZ/watsolution_web/issues/16) |
-| RF02 | Restricción de registro solo a funcionarios | HU001 |
-| RF03 | Validación de unicidad de usuario | HU001 |
+| RF02 | Restricción de registro solo a funcionarios | [HU001](https://github.com/MAKEBUZ/watsolution_web/issues/16) |
+| RF03 | Validación de unicidad de usuario | [HU001](https://github.com/MAKEBUZ/watsolution_web/issues/16) |
 | RF04 | Edición de información de usuarios | HU002 |
 | RF05 | Desactivación de usuarios | HU003 |
 | RF06 | Gestión de roles | HU004 |
