@@ -20,7 +20,7 @@ El sistema debe asignar roles (usuario, funcionario, administrador).
 
 
 
-# ** 2. Autenticación y Sesión**
+#** 2. Autenticación y Sesión**
 
 ## RF07 – Inicio de sesión de usuarios
 El sistema debe permitir a los usuarios iniciar sesión con correo y contraseña.
