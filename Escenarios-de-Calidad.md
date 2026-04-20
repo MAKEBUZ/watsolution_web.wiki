@@ -1,4 +1,4 @@
-## EC001 – Autenticación segura
+## EC01 – Autenticación segura
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -10,7 +10,7 @@
 | Respuesta | Validar credenciales y autenticar el acceso según el rol |
 | Medida | 95% de autenticaciones exitosas en < 2 segundos |
 
-## EC002 – Registro offline de mediciones
+## EC02 – Registro offline de mediciones
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -22,7 +22,7 @@
 | Respuesta | Guardar la medición localmente para sincronización posterior |
 | Medida | 100% de registros almacenados sin pérdida de datos |
 
-## EC003 – Sincronización automática
+## EC03 – Sincronización automática
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -34,7 +34,7 @@
 | Respuesta | Sincronizar automáticamente la información pendiente |
 | Medida | Sincronización completada en < 30 segundos |
 
-## EC004 – Generación rápida de facturas
+## EC04 – Generación rápida de facturas
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -46,7 +46,7 @@
 | Respuesta | Generar factura automáticamente |
 | Medida | Factura generada en < 5 segundos |
 
-## EC005 – Disponibilidad del sistema
+## EC05 – Disponibilidad del sistema
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -58,7 +58,7 @@
 | Respuesta | Permitir acceso al sistema sin interrupciones |
 | Medida | Disponibilidad mínima del 99% mensual |
 
-## EC006 – Seguridad de datos
+## EC06 – Seguridad de datos
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -70,7 +70,7 @@
 | Respuesta | Cifrar datos personales y financieros |
 | Medida | 100% de datos sensibles protegidos |
 
-## EC007 – Envío de notificaciones
+## EC07 – Envío de notificaciones
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -82,7 +82,7 @@
 | Respuesta | Enviar mensaje por WhatsApp o SMS |
 | Medida | Notificación entregada en < 1 minuto |
 
-## EC008 – Detección de consumo anómalo
+## EC08 – Detección de consumo anómalo
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -94,7 +94,7 @@
 | Respuesta | Generar observación automática |
 | Medida | Precisión mínima del 90% |
 
-## EC009 – Consulta de historial
+## EC09 – Consulta de historial
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -106,7 +106,7 @@
 | Respuesta | Mostrar historial de consumo y facturación |
 | Medida | Carga de información en < 3 segundos |
 
-## EC010 – Recuperación ante fallos
+## EC10 – Recuperación ante fallos
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -118,7 +118,7 @@
 | Respuesta | Restaurar servicio automáticamente |
 | Medida | Recuperación en < 15 minutos |
 
-## EC011 – Escalabilidad del sistema
+## EC11 – Escalabilidad del sistema
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -130,7 +130,7 @@
 | Respuesta | Mantener funcionamiento estable |
 | Medida | Soportar 5000 usuarios concurrentes |
 
-## EC012 – Integración con PSE
+## EC12 – Integración con PSE
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -142,7 +142,7 @@
 | Respuesta | Procesar y confirmar el pago |
 | Medida | Confirmación en < 30 segundos |
 
-## EC013 – Monitoreo del tanque
+## EC13 – Monitoreo del tanque
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -154,7 +154,7 @@
 | Respuesta | Actualizar datos en tiempo real |
 | Medida | Actualización en < 10 segundos |
 
-## EC014 – Alertas críticas
+## EC14 – Alertas críticas
 
 | Campo | Descripción |
 |-------------|----------------|
@@ -166,7 +166,7 @@
 | Respuesta | Notificar inmediatamente a funcionarios |
 | Medida | Alerta enviada en < 30 segundos |
 
-## EC015 – Impresión móvil
+## EC15 – Impresión móvil
 
 | Campo | Descripción |
 |-------------|----------------|
